@@ -1,0 +1,22 @@
+{
+  "name": "bargheto-secured",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Baboliha power-outage Telegram bot on Cloudflare Workers (security-hardened).",
+  "type": "module",
+  "main": "src/worker.js",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/worker.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^3.80.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

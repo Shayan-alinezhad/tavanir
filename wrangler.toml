@@ -1,0 +1,23 @@
+name = "bargheto"
+main = "src/worker.js"
+compatibility_date = "2024-09-23"
+
+# --- D1 database binding (required) ---
+# Create once:  wrangler d1 create bargheto
+# Then paste the returned database_id below.
+[[d1_databases]]
+binding = "bargheto"
+database_name = "bargheto"
+database_id = "YOUR_D1_DATABASE_ID"
+
+# --- Scheduled triggers (Tehran 01:30 and 07:00) ---
+[triggers]
+crons = ["0 22 * * *", "30 3 * * *"]
+
+# --- Non-secret vars only. NEVER put tokens/passwords here. ---
+# Secrets are set with `wrangler secret put <NAME>` or in the Cloudflare
+# dashboard (Settings -> Variables and Secrets -> Secret):
+#   BOT_TOKEN, WEBHOOK_SECRET, TELEGRAM_SECRET_TOKEN, ADMIN_PASSWORD
+# Optional non-secret:
+[vars]
+ADMIN_USERNAME = "admin"

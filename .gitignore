@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Wrangler / Cloudflare local state
+.wrangler/
+.dev.vars
+dist/
+.mf/
+
+# Secrets and env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and OS/editor junk
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build/test artifacts
+coverage/
+*.tsbuildinfo

@@ -1,0 +1,7 @@
+# Copy to .dev.vars for local `wrangler dev`. NEVER commit the real .dev.vars.
+# These are examples/placeholders only. Generate your own strong values.
+BOT_TOKEN=YOUR_TELEGRAM_BOT_TOKEN_HERE
+WEBHOOK_SECRET=YOUR_LONG_RANDOM_WEBHOOK_PATH_SECRET
+TELEGRAM_SECRET_TOKEN=YOUR_LONG_RANDOM_TELEGRAM_HEADER_SECRET
+ADMIN_PASSWORD=YOUR_STRONG_ADMIN_PASSWORD
+ADMIN_USERNAME=admin
